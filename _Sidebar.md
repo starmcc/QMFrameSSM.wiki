@@ -7,4 +7,3 @@
 - [简单易用的日志输出](https://github.com/starczt1992/JavaSSM_QMFrame/wiki/QmLog)
 - [配置文件说明](https://github.com/starczt1992/JavaSSM_QMFrame/wiki/config)
 - [更新日志](https://github.com/starczt1992/JavaSSM_QMFrame/wiki/update-logger)
-- 小生不才,黄阶初级,跪求各路大仙路过指点迷津
