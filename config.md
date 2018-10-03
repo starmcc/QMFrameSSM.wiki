@@ -52,7 +52,7 @@ base.url:jdbc:mysql://127.0.0.1:3306/test?useUnicode=true&characterEncoding=utf-
 #用户名
 base.username:root
 #密码
-base.password:
+base.password:123456
 #最大连接数量
 base.maxActive:100
 #初始化连接
@@ -112,12 +112,10 @@ wechat.redirect_uri=
 
 #============登录控制============
 #用户管理器是否开启(需配置角色表的表名)
-QmUserManager.open=false
+QmUserManager.open=true
 #权限管理是否开启(需配置权限表的表名)
-QmUserManager.power.open=false
-#用户操作日志记录是否开启(需配置用户日志表的表名)
-QmUserManager.user.logger=true
-#保存到session中用户的key名
+QmUserManager.power.open=true
+#保存到session中用户的key名(自定义,但必须唯一)
 QmUserManager.session.key=qmLoginUser
 #角色表在实际环境中的表名
 QmUserManager.role.tableName=qm_role
@@ -129,6 +127,10 @@ QmUserManager.userLogger.tableName=qm_logger
 QmUserManager.application.power.key=QmUserManagerPowerList
 #存放在全局application的用户列表key名(自定义,但必须唯一)
 QmUserManager.application.list.key=qmLoginUserList
+#用户操作日志记录是否开启(需配置用户日志表的表名)
+QmUserManager.user.logger=true
 #实际开发中用户实体类的账号字段名称(唯一账号字段)
-QmUserManager.usercode.field.name=userName
+QmUserManager.usercode.field.name=adminID
+#登录时的sql语句
+QmUserManager.login.sql=select * from `qm_admin` where adminID = #{userName} AND password = #{password}
 ```
