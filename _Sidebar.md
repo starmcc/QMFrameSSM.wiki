@@ -5,5 +5,6 @@
 - [通用QmService API文档](https://github.com/starmcc/QMFrameSSM/wiki/qm-service)
 - [通用Mapper API文档](https://github.com/starmcc/QMFrameSSM/wiki/mapper)
 - [简单易用的日志输出](https://github.com/starmcc/QMFrameSSM/wiki/QmLog)
+- [Qm用户管理器](https://github.com/starmcc/QMFrameSSM/wiki/qm_user_manager)
 - [配置文件说明](https://github.com/starmcc/QMFrameSSM/wiki/config)
 - [更新日志](https://github.com/starmcc/QMFrameSSM/wiki/update-logger)
