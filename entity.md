@@ -36,3 +36,69 @@
 #### 由于不仔细看文档，频繁在这个问题上出错。
 
 > 如果你的实体类中包含了不是数据库表中的字段，你需要给这个字段加上 **@Transient** 注解，这样通用Mapper在处理单表操作时就不会将标注的属性当成表字段处理！ 
+
+
+## 实体类实例
+
+- 一般的实体类是这样的
+
+```Java
+/**
+ * @author 浅梦工作室
+ * @createDate 2018年10月3日 上午2:08:16
+ * @Description 实体类范例
+ */
+@Table(name = "qm_admin")
+@NameStyle(Style.normal)
+public class Admin {
+
+	@Id
+	private Integer id;
+	private String adminID;
+	private String password;
+	private Integer roleId;
+	@Transient
+	private String tttt; // 不是数据库表中的字段
+
+	public String getTttt() {
+		return tttt;
+	}
+
+	public void setTttt(String tttt) {
+		this.tttt = tttt;
+	}
+
+	public Integer getRoleId() {
+		return roleId;
+	}
+
+	public void setRoleId(Integer roleId) {
+		this.roleId = roleId;
+	}
+
+	public Integer getId() {
+		return id;
+	}
+
+	public String getAdminID() {
+		return adminID;
+	}
+
+	public String getPassword() {
+		return password;
+	}
+
+	public void setId(Integer id) {
+		this.id = id;
+	}
+
+	public void setAdminID(String adminID) {
+		this.adminID = adminID;
+	}
+
+	public void setPassword(String password) {
+		this.password = password;
+	}
+
+}
+```
