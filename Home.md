@@ -21,33 +21,26 @@
 
 4. 打印Controller控制器进入退出日志
 
-5. 拦截器版本控制高度封装
+5. Redis集成Jedis操作工具
 
-6. Redis集成Jedis操作工具
+6. Maven项目管理
 
-7. 前后端分离工具包ApiUtils工具类
+7. 双向传递数据加密环境
 
-8. Maven项目管理
-
-9. 双向传递数据加密环境
-
-10. 通用用户权限管理器(包括用户登录、信息储存、权限管理、在线列表等)基于Session
-
-11. 微信公众号授权
+8.  微信公众号授权
 
 ### 框架目录
 
-#### 框架源码集成在code包
+#### 框架源码集成在frame包
 
-#### 开发目录（dev）
+#### 开发目录（code）
 
 - dao（数据持久层）
 - entity（实体类）
 - service（业务层）
 - controller（控制层）
-- util（工具包）
 
-> 上面所示的目录均为规范而定，请不要擅自更改目录结构。
+> 上面所示的目录均为规范而定，也是俗称约定的三层架构规范。
 
 > Spring、Spring MVC、Mybatis配置文件目录
 
@@ -60,8 +53,9 @@ SpringMVC-Servlet.xml
 > 全局配置文件
 
 ```properties
-config.properties
+base.properties
 log4j.properties
+qm-frame.properties
 ```
 
 # 关于作者
